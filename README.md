@@ -8,9 +8,9 @@ A tiny, fast, general-purpose programming language.
 
 ### Option 1: Download a pre-built binary (recommended)
 
-No Go compiler is required — every release ships pre-built binaries on the [Releases](https://github.com/Itshardtofindagoodname/say_less/releases) page.
+No Go compiler is required — every release ships pre-built binaries on the [Releases](https://github.com/debarjunthakur/sale/releases) page.
 
-Download the latest release for your platform from the [Releases](https://github.com/Itshardtofindagoodname/say_less/releases) page.
+Download the latest release for your platform from the [Releases](https://github.com/debarjunthakur/sale/releases) page.
 
 | Platform | File |
 |----------|------|
@@ -86,8 +86,8 @@ Get-Command sale -ErrorAction SilentlyContinue   # should return nothing
 Requires [Go](https://go.dev/dl/) 1.21 or later.
 
 ```bash
-git clone https://github.com/yourname/say_less.git
-cd say_less
+git clone https://github.com/debarjunthakur/sale.git
+cd sale
 go build -o sale ./cmd/sale/        # macOS / Linux
 go build -o sale.exe ./cmd/sale/    # Windows
 ```

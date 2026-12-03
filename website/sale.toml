@@ -1,0 +1,17 @@
+name = "docs"
+version = "0.1.0"
+
+# Say Less package manifest.
+#
+# Dependencies are installed with the inbuilt installer:
+#
+#     sale install
+#
+# Built-in modules ship with the compiler. npm: and pip: entries are handed to
+# the corresponding package manager by `sale install`, and are also vendored
+# into public/ so the docs site never loads anything from a CDN.
+[dependencies]
+http = "0.1"
+json = "0.1"
+npm:gsap = "3.12.5"
+pip:matplotlib = "3.9.0"

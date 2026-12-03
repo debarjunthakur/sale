@@ -18,3 +18,7 @@ Thumbs.db
 
 # Kilo
 .kilo/
+.pry/
+.pryremove
+node_modules/
+website/build/
