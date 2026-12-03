@@ -30,8 +30,9 @@ case "$OS" in
         ;;
 esac
 
-# Check if binary exists in current directory
+# Check if binary exists in current directory (release archives name it "sale")
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+[ -f "$SCRIPT_DIR/sale" ] && BINARY="sale"
 if [ ! -f "$SCRIPT_DIR/$BINARY" ]; then
     echo "Error: $BINARY not found in current directory."
     echo "Make sure you run this script from the distribution folder."
